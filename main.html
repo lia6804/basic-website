@@ -6,12 +6,11 @@
                 width: 100vw;
                 height: 100vh;
                 background-color: red;
-                box-sizing: border-box;
-                margin: 0px;
+                display: flex;
+                margin: 0;
             }
             .vlayout{
-                width: 100%;
-                height: 100%;
+                flex:1;
                 display: flex;
                 flex-direction: column;
 
@@ -19,6 +18,9 @@
             .top{
                 flex: 1;
                 background-color: yellow;
+                justify-content: center;
+                align-items: center;
+
 
 
             }
@@ -31,7 +33,10 @@
     </head>
     <body>
         <div class="vlayout">
-            <div class ="top"></div>
+            <div class ="top vlayout">
+                <button>My button</button>
+
+            </div>
             <div class="bottom"></div>
             
         </div>
